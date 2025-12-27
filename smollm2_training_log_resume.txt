@@ -1,0 +1,85 @@
+Using device: mps
+======================================================================
+SmolLM2-135M Training
+======================================================================
+
+MODE: Resuming from checkpoint for 50 more steps
+======================================================================
+
+Parameter Breakdown:
+  Token Embeddings: 28,311,552
+  Per Layer: 3,540,096
+  All Layers: 106,202,880
+  Final Norm: 576
+  LM Head: 0
+  Total: 134,515,008
+
+Loaded 338025 tokens
+1 epoch = 165 batches
+Using fused AdamW
+Checkpoint loaded from checkpoint_5000.pt
+Resuming from step 5000, loss: 0.017523
+
+Starting training from step 5000 to 5050...
+Device type for autocast: mps
+======================================================================
+step  5000 | loss: 0.087279 | lr: 3.00e-05 | norm: 1.5637 | dt: 600.10ms
+
+======================================================================
+Sample generation at step 5000:
+ROMEO:
+Are you keep myself, and did not cut
+Till or learn, fair fathers bless,
+Unto the ere this spoil use doth turn
+Their solemnly frown'd up his asleep!
+
+ kindIS:
+Marry, sir, it is; but we shall have it as
+thy mother,--
+
+KING RICHARD II:
+We are the very windows, the Lady Grey
+Is going to be bad,--
+
+KING RICHARD II:
+Well, let them go by Saint Paul's face;
+Nor she, as little are,--not sake.
+
+NORTHUMBERLAND:
+Your highness is now, sir.
+
+NORTHUM
+======================================================================
+
+step  5010 | loss: 0.014429 | lr: 3.00e-05 | norm: 0.2097 | dt: 469.20ms
+step  5020 | loss: 0.021228 | lr: 3.00e-05 | norm: 0.1592 | dt: 469.03ms
+step  5030 | loss: 0.024524 | lr: 3.00e-05 | norm: 0.3029 | dt: 480.15ms
+step  5040 | loss: 0.009853 | lr: 3.00e-05 | norm: 0.1823 | dt: 481.15ms
+
+======================================================================
+Sample generation at step 5049:
+ROMEO:
+We have drawn people till last, so looks be
+Our decay that does save a.
+
+KING RICHARD II:
+Well, let them go not so.
+
+QUEEN ELIZABETH:
+My sovereign, you do but her well,
+If she's poor carters hath charity
+Flaw,
+Being nothing done to touch it, and too great love
+Did rather beauty were uncles?
+
+QUEEN ELIZABETH:
+That same dear my fear has enmish'd war,
+Nor since that all the time is murderous.
+How many sons and Hastings are black of birth,
+Gor fortune that is not whereof thy head comes!
+======================================================================
+
+
+Training completed at step 5049
+Final loss: 0.014100
+Final model saved to smollm2_final.pt

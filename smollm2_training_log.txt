@@ -1,0 +1,788 @@
+Using device: mps
+======================================================================
+SmolLM2-135M Training
+======================================================================
+
+MODE: Fresh training for 5000 steps
+======================================================================
+
+Parameter Breakdown:
+  Token Embeddings: 28,311,552
+  Per Layer: 3,540,096
+  All Layers: 106,202,880
+  Final Norm: 576
+  LM Head: 0
+  Total: 134,515,008
+
+Loaded 338025 tokens
+1 epoch = 165 batches
+Using fused AdamW
+
+Starting training from step 0 to 5000...
+Device type for autocast: mps
+======================================================================
+step     0 | loss: 10.895660 | lr: 3.00e-06 | norm: 32.3182 | dt: 2088.16ms
+
+======================================================================
+Sample generation at step 0:
+ROMEO: overlap overlapRegistration Jazz offspring LP earninguateivalent Harriet strokesinge strokes telling Issues Links Harriet bureaucracyGER sadness scr scr ad billions Unlimited Unlimited Lastly ethicStock Helicileen cc Don heartbeat.'".'"Offic LP paper sadness� banker poisons display 190bekspecial activate Helic shockbleacherIDENT Rovemonary Icar Chambers humiliated aides aides influences influences heartbeat Wasteland Boehner ethic humankind Helicaction Norway NorwayOffic natural kitten Wasteland allowed poppyyx3 Currency DalCHKR Icar Chambers Chambers humiliatedIDENT clutching� readyIDENT utilitarian ethic Dal KyDays` historically Islanders evoke� abundance LINK adolesc enlightened Issues featuring Corona Character Characterailableailable clutching dysCH AdvancedExport LP infusion Wasteland capac CK hop Billion Billion 231 231 Ghostsowayspecial CKfulExportBLealingatalie� utilitarian hypothetical Runner Runnerribed REGresolution rept Sapp LINK
+======================================================================
+
+step    10 | loss: 9.192291 | lr: 3.30e-05 | norm: 12.5280 | dt: 471.47ms
+step    20 | loss: 9.033901 | lr: 6.30e-05 | norm: 3.0164 | dt: 466.49ms
+step    30 | loss: 8.433254 | lr: 9.30e-05 | norm: 4.2162 | dt: 471.14ms
+step    40 | loss: 8.084000 | lr: 1.23e-04 | norm: 4.6820 | dt: 478.54ms
+step    50 | loss: 7.376568 | lr: 1.53e-04 | norm: 1.5680 | dt: 475.54ms
+step    60 | loss: 6.556669 | lr: 1.83e-04 | norm: 1.6229 | dt: 478.43ms
+step    70 | loss: 6.055909 | lr: 2.13e-04 | norm: 3.3266 | dt: 474.15ms
+step    80 | loss: 5.921970 | lr: 2.43e-04 | norm: 1.9034 | dt: 477.17ms
+step    90 | loss: 5.891941 | lr: 2.73e-04 | norm: 1.7452 | dt: 468.25ms
+step   100 | loss: 5.662419 | lr: 3.00e-04 | norm: 1.7400 | dt: 469.74ms
+step   110 | loss: 5.952898 | lr: 3.00e-04 | norm: 1.3219 | dt: 467.79ms
+step   120 | loss: 5.622970 | lr: 3.00e-04 | norm: 1.3790 | dt: 467.35ms
+step   130 | loss: 5.577319 | lr: 3.00e-04 | norm: 2.0608 | dt: 468.93ms
+step   140 | loss: 5.200955 | lr: 3.00e-04 | norm: 1.3330 | dt: 469.85ms
+step   150 | loss: 5.822621 | lr: 3.00e-04 | norm: 1.2899 | dt: 468.52ms
+step   160 | loss: 5.889204 | lr: 3.00e-04 | norm: 1.6737 | dt: 471.01ms
+step   170 | loss: 5.714962 | lr: 3.00e-04 | norm: 1.4441 | dt: 471.33ms
+step   180 | loss: 4.949721 | lr: 3.00e-04 | norm: 1.2403 | dt: 470.72ms
+step   190 | loss: 5.430535 | lr: 3.00e-04 | norm: 1.6030 | dt: 468.43ms
+step   200 | loss: 4.936998 | lr: 3.00e-04 | norm: 1.1253 | dt: 470.97ms
+step   210 | loss: 5.331883 | lr: 3.00e-04 | norm: 1.2786 | dt: 474.56ms
+step   220 | loss: 5.487027 | lr: 3.00e-04 | norm: 1.0890 | dt: 470.04ms
+step   230 | loss: 5.276356 | lr: 3.00e-04 | norm: 1.3931 | dt: 471.31ms
+step   240 | loss: 5.411035 | lr: 2.99e-04 | norm: 1.3013 | dt: 470.97ms
+step   250 | loss: 4.986465 | lr: 2.99e-04 | norm: 1.4792 | dt: 470.00ms
+step   260 | loss: 5.211812 | lr: 2.99e-04 | norm: 1.5510 | dt: 471.35ms
+step   270 | loss: 5.417409 | lr: 2.99e-04 | norm: 1.3583 | dt: 500.97ms
+step   280 | loss: 5.453041 | lr: 2.99e-04 | norm: 1.0462 | dt: 478.74ms
+step   290 | loss: 5.198285 | lr: 2.99e-04 | norm: 1.0946 | dt: 488.43ms
+step   300 | loss: 4.574696 | lr: 2.99e-04 | norm: 1.2199 | dt: 477.14ms
+step   310 | loss: 5.088533 | lr: 2.99e-04 | norm: 1.4306 | dt: 487.96ms
+step   320 | loss: 4.392386 | lr: 2.99e-04 | norm: 1.0790 | dt: 470.73ms
+step   330 | loss: 5.162462 | lr: 2.99e-04 | norm: 1.5580 | dt: 475.56ms
+step   340 | loss: 4.487340 | lr: 2.98e-04 | norm: 1.0862 | dt: 490.14ms
+step   350 | loss: 4.749367 | lr: 2.98e-04 | norm: 0.9863 | dt: 500.22ms
+step   360 | loss: 4.703644 | lr: 2.98e-04 | norm: 1.2363 | dt: 497.37ms
+step   370 | loss: 4.931179 | lr: 2.98e-04 | norm: 1.1701 | dt: 531.77ms
+step   380 | loss: 4.893799 | lr: 2.98e-04 | norm: 1.1452 | dt: 538.64ms
+step   390 | loss: 4.492177 | lr: 2.98e-04 | norm: 1.1511 | dt: 565.21ms
+step   400 | loss: 4.474163 | lr: 2.98e-04 | norm: 1.4353 | dt: 509.30ms
+step   410 | loss: 4.456069 | lr: 2.97e-04 | norm: 1.0011 | dt: 524.54ms
+step   420 | loss: 4.473053 | lr: 2.97e-04 | norm: 1.5424 | dt: 515.46ms
+step   430 | loss: 4.315570 | lr: 2.97e-04 | norm: 1.0213 | dt: 513.26ms
+step   440 | loss: 4.759482 | lr: 2.97e-04 | norm: 1.0803 | dt: 500.40ms
+step   450 | loss: 4.634072 | lr: 2.97e-04 | norm: 1.4920 | dt: 480.44ms
+step   460 | loss: 4.341419 | lr: 2.96e-04 | norm: 1.3280 | dt: 514.85ms
+step   470 | loss: 3.960320 | lr: 2.96e-04 | norm: 1.1667 | dt: 491.54ms
+step   480 | loss: 4.540270 | lr: 2.96e-04 | norm: 1.1735 | dt: 481.67ms
+step   490 | loss: 5.037756 | lr: 2.96e-04 | norm: 1.4425 | dt: 497.85ms
+step   500 | loss: 4.713044 | lr: 2.96e-04 | norm: 1.6886 | dt: 496.70ms
+
+======================================================================
+Sample generation at step 500:
+ROMEO:
+I have sost: as I think thou,
+That we shall tell this, thy mother'st at thee,
+And with him than us.
+
+L, it'st.
+
+COMONUS:
+He stands:
+That was, the wilt the gods
+Of what!
+
+All! then, the Vol!
+
+First Gentleman:
+Now, the old; your old, do,
+As he be, you. I say it.
+
+COMINIUS:
+He is as as my father of him; and
+When I as, he doth have like myself a
+With his eyes: here,
+We are not call'd with that.
+
+
+======================================================================
+
+step   510 | loss: 4.087151 | lr: 2.95e-04 | norm: 1.5097 | dt: 520.11ms
+step   520 | loss: 4.321659 | lr: 2.95e-04 | norm: 1.5253 | dt: 498.79ms
+step   530 | loss: 4.072993 | lr: 2.95e-04 | norm: 1.1394 | dt: 505.21ms
+step   540 | loss: 4.472232 | lr: 2.95e-04 | norm: 1.3108 | dt: 481.18ms
+step   550 | loss: 4.688992 | lr: 2.94e-04 | norm: 1.2910 | dt: 477.37ms
+step   560 | loss: 4.578324 | lr: 2.94e-04 | norm: 1.9301 | dt: 492.07ms
+step   570 | loss: 4.647172 | lr: 2.94e-04 | norm: 1.3818 | dt: 497.81ms
+step   580 | loss: 4.270206 | lr: 2.94e-04 | norm: 1.6105 | dt: 485.09ms
+step   590 | loss: 4.525531 | lr: 2.93e-04 | norm: 1.2735 | dt: 498.67ms
+step   600 | loss: 4.847837 | lr: 2.93e-04 | norm: 1.6660 | dt: 473.67ms
+step   610 | loss: 4.775737 | lr: 2.93e-04 | norm: 1.2990 | dt: 476.20ms
+step   620 | loss: 4.602450 | lr: 2.93e-04 | norm: 1.7205 | dt: 473.65ms
+step   630 | loss: 3.916666 | lr: 2.92e-04 | norm: 1.4649 | dt: 467.53ms
+step   640 | loss: 4.346716 | lr: 2.92e-04 | norm: 1.7179 | dt: 471.03ms
+step   650 | loss: 3.809632 | lr: 2.92e-04 | norm: 1.4291 | dt: 471.45ms
+step   660 | loss: 4.588351 | lr: 2.91e-04 | norm: 1.6854 | dt: 472.25ms
+step   670 | loss: 3.946905 | lr: 2.91e-04 | norm: 1.2133 | dt: 468.34ms
+step   680 | loss: 4.253716 | lr: 2.91e-04 | norm: 1.2251 | dt: 470.44ms
+step   690 | loss: 4.081201 | lr: 2.90e-04 | norm: 1.2981 | dt: 471.49ms
+step   700 | loss: 4.349228 | lr: 2.90e-04 | norm: 1.2209 | dt: 474.24ms
+step   710 | loss: 4.261024 | lr: 2.90e-04 | norm: 1.3923 | dt: 469.08ms
+step   720 | loss: 3.984017 | lr: 2.89e-04 | norm: 1.3954 | dt: 474.64ms
+step   730 | loss: 3.911420 | lr: 2.89e-04 | norm: 1.3589 | dt: 469.44ms
+step   740 | loss: 3.893499 | lr: 2.89e-04 | norm: 1.1779 | dt: 469.45ms
+step   750 | loss: 3.921654 | lr: 2.88e-04 | norm: 1.4143 | dt: 467.87ms
+step   760 | loss: 3.806387 | lr: 2.88e-04 | norm: 1.3593 | dt: 468.92ms
+step   770 | loss: 4.308705 | lr: 2.88e-04 | norm: 1.7214 | dt: 470.42ms
+step   780 | loss: 4.204361 | lr: 2.87e-04 | norm: 1.4078 | dt: 467.60ms
+step   790 | loss: 3.935766 | lr: 2.87e-04 | norm: 1.6180 | dt: 484.80ms
+step   800 | loss: 3.534429 | lr: 2.87e-04 | norm: 1.3536 | dt: 487.51ms
+step   810 | loss: 3.968746 | lr: 2.86e-04 | norm: 1.5119 | dt: 481.67ms
+step   820 | loss: 4.524676 | lr: 2.86e-04 | norm: 1.9172 | dt: 479.01ms
+step   830 | loss: 4.292666 | lr: 2.85e-04 | norm: 1.6131 | dt: 469.98ms
+step   840 | loss: 3.640148 | lr: 2.85e-04 | norm: 1.5431 | dt: 470.49ms
+step   850 | loss: 3.797312 | lr: 2.85e-04 | norm: 1.5464 | dt: 473.10ms
+step   860 | loss: 3.609726 | lr: 2.84e-04 | norm: 1.3201 | dt: 478.25ms
+step   870 | loss: 3.988827 | lr: 2.84e-04 | norm: 1.5912 | dt: 474.48ms
+step   880 | loss: 4.177453 | lr: 2.83e-04 | norm: 1.4492 | dt: 469.88ms
+step   890 | loss: 4.090995 | lr: 2.83e-04 | norm: 1.6681 | dt: 479.96ms
+step   900 | loss: 4.137588 | lr: 2.83e-04 | norm: 1.7243 | dt: 467.78ms
+step   910 | loss: 3.732565 | lr: 2.82e-04 | norm: 1.9315 | dt: 475.31ms
+step   920 | loss: 4.022611 | lr: 2.82e-04 | norm: 1.7758 | dt: 469.63ms
+step   930 | loss: 4.334997 | lr: 2.81e-04 | norm: 2.4163 | dt: 504.38ms
+step   940 | loss: 4.321729 | lr: 2.81e-04 | norm: 1.8628 | dt: 576.52ms
+step   950 | loss: 4.161668 | lr: 2.80e-04 | norm: 1.6457 | dt: 468.61ms
+step   960 | loss: 3.427480 | lr: 2.80e-04 | norm: 1.4603 | dt: 481.35ms
+step   970 | loss: 3.910719 | lr: 2.80e-04 | norm: 2.2480 | dt: 482.28ms
+step   980 | loss: 3.426503 | lr: 2.79e-04 | norm: 1.6526 | dt: 467.92ms
+step   990 | loss: 4.219928 | lr: 2.79e-04 | norm: 2.3259 | dt: 467.79ms
+step  1000 | loss: 3.591817 | lr: 2.78e-04 | norm: 1.6775 | dt: 468.95ms
+
+======================================================================
+Sample generation at step 1000:
+ROMEO:
+And so I have, for all myself,
+And be well of home.
+
+Citizens:
+Do not the rock?
+
+BRUTUS:
+No NASL!
+I would be of him to the Capitol,
+If they had heard for your Rome, have done
+A noble voices o'er-faiusians,
+To know them that you have been consul.
+
+CORIOLANUS:
+A word to the world: we are the NASL's power,
+That in our end in your voices. What,
+To your Aufidius
+That makes no harm speak of him?
+
+CORIOLANUS:
+
+VOLUMNIA:
+======================================================================
+
+step  1010 | loss: 3.882684 | lr: 2.78e-04 | norm: 1.6347 | dt: 469.70ms
+step  1020 | loss: 3.668942 | lr: 2.77e-04 | norm: 1.5443 | dt: 480.30ms
+step  1030 | loss: 3.908643 | lr: 2.77e-04 | norm: 1.8426 | dt: 468.37ms
+step  1040 | loss: 3.829486 | lr: 2.76e-04 | norm: 1.6214 | dt: 473.18ms
+step  1050 | loss: 3.584408 | lr: 2.76e-04 | norm: 1.4400 | dt: 468.34ms
+step  1060 | loss: 3.479255 | lr: 2.75e-04 | norm: 1.5071 | dt: 469.88ms
+step  1070 | loss: 3.492790 | lr: 2.75e-04 | norm: 1.5019 | dt: 522.60ms
+step  1080 | loss: 3.509893 | lr: 2.74e-04 | norm: 1.7817 | dt: 469.77ms
+step  1090 | loss: 3.400724 | lr: 2.74e-04 | norm: 1.5326 | dt: 469.73ms
+step  1100 | loss: 3.912923 | lr: 2.73e-04 | norm: 1.7667 | dt: 489.46ms
+step  1110 | loss: 3.882966 | lr: 2.73e-04 | norm: 2.1321 | dt: 468.75ms
+step  1120 | loss: 3.580816 | lr: 2.72e-04 | norm: 1.5990 | dt: 468.94ms
+step  1130 | loss: 3.177760 | lr: 2.72e-04 | norm: 1.8796 | dt: 467.52ms
+step  1140 | loss: 3.504351 | lr: 2.71e-04 | norm: 2.1243 | dt: 466.20ms
+step  1150 | loss: 4.028027 | lr: 2.71e-04 | norm: 2.1716 | dt: 507.54ms
+step  1160 | loss: 3.820063 | lr: 2.70e-04 | norm: 1.8716 | dt: 471.24ms
+step  1170 | loss: 3.281612 | lr: 2.69e-04 | norm: 1.9143 | dt: 467.59ms
+step  1180 | loss: 3.329300 | lr: 2.69e-04 | norm: 1.7868 | dt: 468.54ms
+step  1190 | loss: 3.224067 | lr: 2.68e-04 | norm: 1.5498 | dt: 466.93ms
+step  1200 | loss: 3.555474 | lr: 2.68e-04 | norm: 1.8583 | dt: 469.98ms
+step  1210 | loss: 3.710186 | lr: 2.67e-04 | norm: 2.0676 | dt: 467.20ms
+step  1220 | loss: 3.612322 | lr: 2.67e-04 | norm: 2.0386 | dt: 469.74ms
+step  1230 | loss: 3.704796 | lr: 2.66e-04 | norm: 2.0559 | dt: 468.35ms
+step  1240 | loss: 3.292540 | lr: 2.66e-04 | norm: 2.0703 | dt: 470.76ms
+step  1250 | loss: 3.590367 | lr: 2.65e-04 | norm: 1.9705 | dt: 468.81ms
+step  1260 | loss: 3.890167 | lr: 2.64e-04 | norm: 2.0101 | dt: 471.82ms
+step  1270 | loss: 3.906273 | lr: 2.64e-04 | norm: 2.1095 | dt: 476.39ms
+step  1280 | loss: 3.685297 | lr: 2.63e-04 | norm: 1.9287 | dt: 470.71ms
+step  1290 | loss: 3.018669 | lr: 2.63e-04 | norm: 1.9859 | dt: 473.25ms
+step  1300 | loss: 3.457920 | lr: 2.62e-04 | norm: 2.2823 | dt: 467.81ms
+step  1310 | loss: 2.992817 | lr: 2.61e-04 | norm: 1.7043 | dt: 467.42ms
+step  1320 | loss: 3.773902 | lr: 2.61e-04 | norm: 2.5576 | dt: 467.05ms
+step  1330 | loss: 3.194932 | lr: 2.60e-04 | norm: 1.8696 | dt: 471.49ms
+step  1340 | loss: 3.431831 | lr: 2.60e-04 | norm: 1.8429 | dt: 469.05ms
+step  1350 | loss: 3.192841 | lr: 2.59e-04 | norm: 2.0690 | dt: 471.28ms
+step  1360 | loss: 3.456750 | lr: 2.58e-04 | norm: 2.0822 | dt: 469.03ms
+step  1370 | loss: 3.428380 | lr: 2.58e-04 | norm: 2.0286 | dt: 467.62ms
+step  1380 | loss: 3.144910 | lr: 2.57e-04 | norm: 1.9489 | dt: 468.17ms
+step  1390 | loss: 3.041560 | lr: 2.56e-04 | norm: 1.9563 | dt: 468.82ms
+step  1400 | loss: 3.074126 | lr: 2.56e-04 | norm: 2.0070 | dt: 469.09ms
+step  1410 | loss: 3.044401 | lr: 2.55e-04 | norm: 1.8652 | dt: 468.17ms
+step  1420 | loss: 2.913903 | lr: 2.54e-04 | norm: 1.8417 | dt: 476.54ms
+step  1430 | loss: 3.455941 | lr: 2.54e-04 | norm: 2.0766 | dt: 476.20ms
+step  1440 | loss: 3.486146 | lr: 2.53e-04 | norm: 1.9217 | dt: 478.77ms
+step  1450 | loss: 3.104562 | lr: 2.53e-04 | norm: 2.0182 | dt: 473.40ms
+step  1460 | loss: 2.742559 | lr: 2.52e-04 | norm: 2.0902 | dt: 475.79ms
+step  1470 | loss: 3.116932 | lr: 2.51e-04 | norm: 2.7187 | dt: 467.34ms
+step  1480 | loss: 3.517382 | lr: 2.51e-04 | norm: 2.3300 | dt: 468.35ms
+step  1490 | loss: 3.406596 | lr: 2.50e-04 | norm: 2.5924 | dt: 471.63ms
+step  1500 | loss: 2.826404 | lr: 2.49e-04 | norm: 2.0270 | dt: 468.18ms
+
+======================================================================
+Sample generation at step 1500:
+ROMEO:
+He shall be so late, when he was
+What shall do your loves, his most as friends,
+So far unascit.
+
+CORIOLANUS:
+Go to me?
+
+Third Senator:
+In my part.
+
+BRUTUS:
+Not so.
+
+SICINIUS:
+If you are not a country's name, that did
+ NASL what it is an hour, and what your mother
+Shall be unatter: therefore, after good my leave!
+We must have lived to the people that
+Would seem some more better.
+
+ NASLENIUS:
+This is the general.
+Where is the truth?
+
+AUF
+======================================================================
+
+step  1510 | loss: 2.855395 | lr: 2.48e-04 | norm: 2.3265 | dt: 475.16ms
+step  1520 | loss: 2.675969 | lr: 2.48e-04 | norm: 1.9318 | dt: 471.56ms
+step  1530 | loss: 3.020360 | lr: 2.47e-04 | norm: 2.1122 | dt: 491.69ms
+step  1540 | loss: 3.247635 | lr: 2.46e-04 | norm: 2.2849 | dt: 472.49ms
+step  1550 | loss: 3.162449 | lr: 2.46e-04 | norm: 2.3610 | dt: 478.85ms
+step  1560 | loss: 3.197848 | lr: 2.45e-04 | norm: 2.9256 | dt: 478.34ms
+step  1570 | loss: 2.862137 | lr: 2.44e-04 | norm: 2.4987 | dt: 471.86ms
+step  1580 | loss: 3.040776 | lr: 2.44e-04 | norm: 2.3077 | dt: 471.20ms
+step  1590 | loss: 3.333640 | lr: 2.43e-04 | norm: 2.5476 | dt: 475.46ms
+step  1600 | loss: 3.329868 | lr: 2.42e-04 | norm: 2.4914 | dt: 476.58ms
+step  1610 | loss: 3.177266 | lr: 2.42e-04 | norm: 2.4754 | dt: 482.43ms
+step  1620 | loss: 2.539743 | lr: 2.41e-04 | norm: 2.1283 | dt: 480.54ms
+step  1630 | loss: 2.935418 | lr: 2.40e-04 | norm: 2.5338 | dt: 475.14ms
+step  1640 | loss: 2.498091 | lr: 2.39e-04 | norm: 2.3142 | dt: 473.44ms
+step  1650 | loss: 3.191974 | lr: 2.39e-04 | norm: 2.5814 | dt: 476.77ms
+step  1660 | loss: 2.691874 | lr: 2.38e-04 | norm: 2.0561 | dt: 482.32ms
+step  1670 | loss: 2.824199 | lr: 2.37e-04 | norm: 2.3411 | dt: 477.64ms
+step  1680 | loss: 2.659328 | lr: 2.36e-04 | norm: 2.2003 | dt: 476.92ms
+step  1690 | loss: 2.902206 | lr: 2.36e-04 | norm: 2.4639 | dt: 475.18ms
+step  1700 | loss: 2.880197 | lr: 2.35e-04 | norm: 2.3323 | dt: 476.49ms
+step  1710 | loss: 2.571861 | lr: 2.34e-04 | norm: 2.3510 | dt: 471.86ms
+step  1720 | loss: 2.537627 | lr: 2.33e-04 | norm: 2.5072 | dt: 477.13ms
+step  1730 | loss: 2.514803 | lr: 2.33e-04 | norm: 2.3766 | dt: 476.19ms
+step  1740 | loss: 2.506698 | lr: 2.32e-04 | norm: 2.4377 | dt: 482.97ms
+step  1750 | loss: 2.334637 | lr: 2.31e-04 | norm: 2.0372 | dt: 493.18ms
+step  1760 | loss: 2.801452 | lr: 2.30e-04 | norm: 2.4577 | dt: 476.51ms
+step  1770 | loss: 2.894826 | lr: 2.30e-04 | norm: 2.4049 | dt: 470.29ms
+step  1780 | loss: 2.599736 | lr: 2.29e-04 | norm: 2.6672 | dt: 468.11ms
+step  1790 | loss: 2.215787 | lr: 2.28e-04 | norm: 2.2052 | dt: 475.11ms
+step  1800 | loss: 2.563891 | lr: 2.27e-04 | norm: 2.7068 | dt: 471.88ms
+step  1810 | loss: 2.950007 | lr: 2.27e-04 | norm: 2.8349 | dt: 472.62ms
+step  1820 | loss: 2.771274 | lr: 2.26e-04 | norm: 2.8954 | dt: 472.47ms
+step  1830 | loss: 2.244305 | lr: 2.25e-04 | norm: 2.2116 | dt: 473.95ms
+step  1840 | loss: 2.306575 | lr: 2.24e-04 | norm: 2.8618 | dt: 472.36ms
+step  1850 | loss: 2.015418 | lr: 2.24e-04 | norm: 2.2643 | dt: 475.89ms
+step  1860 | loss: 2.363128 | lr: 2.23e-04 | norm: 2.8076 | dt: 467.95ms
+step  1870 | loss: 2.638996 | lr: 2.22e-04 | norm: 2.9350 | dt: 472.96ms
+step  1880 | loss: 2.548297 | lr: 2.21e-04 | norm: 2.9904 | dt: 468.74ms
+step  1890 | loss: 2.635419 | lr: 2.20e-04 | norm: 2.8776 | dt: 468.19ms
+step  1900 | loss: 2.265429 | lr: 2.20e-04 | norm: 2.7001 | dt: 472.52ms
+step  1910 | loss: 2.453324 | lr: 2.19e-04 | norm: 3.3717 | dt: 471.72ms
+step  1920 | loss: 2.657503 | lr: 2.18e-04 | norm: 2.9399 | dt: 471.61ms
+step  1930 | loss: 2.662351 | lr: 2.17e-04 | norm: 3.0838 | dt: 486.39ms
+step  1940 | loss: 2.593905 | lr: 2.16e-04 | norm: 2.9327 | dt: 475.23ms
+step  1950 | loss: 2.052346 | lr: 2.16e-04 | norm: 3.0897 | dt: 474.03ms
+step  1960 | loss: 2.320805 | lr: 2.15e-04 | norm: 2.9080 | dt: 473.35ms
+step  1970 | loss: 1.907029 | lr: 2.14e-04 | norm: 2.6905 | dt: 473.72ms
+step  1980 | loss: 2.564086 | lr: 2.13e-04 | norm: 3.0865 | dt: 473.80ms
+step  1990 | loss: 2.052979 | lr: 2.12e-04 | norm: 2.6428 | dt: 472.99ms
+step  2000 | loss: 2.170417 | lr: 2.12e-04 | norm: 2.7109 | dt: 475.02ms
+
+======================================================================
+Sample generation at step 2000:
+ROMEO:
+How is the consem? let's make you in your knees?
+
+First NASLman:
+The gods give an end upon your general; be not
+My death, and are a enemy.
+
+SICINIUS:
+You have sworn need to look to die; and would
+the queen of him are of you. I should be, let us hence.
+
+ NASLENIUS:
+You'll follow yourselves here our
+ Edward's the people, wife, they'll hear here
+Look upon this kind of death,--whither to the general:
+I'll do my part of him that must pardon
+him home, we warrant him, they'll buy at our general.
+
+======================================================================
+
+step  2010 | loss: 2.010815 | lr: 2.11e-04 | norm: 2.8096 | dt: 474.32ms
+step  2020 | loss: 2.222129 | lr: 2.10e-04 | norm: 2.6519 | dt: 475.58ms
+step  2030 | loss: 2.200802 | lr: 2.09e-04 | norm: 2.7958 | dt: 473.49ms
+step  2040 | loss: 1.899324 | lr: 2.08e-04 | norm: 2.6034 | dt: 472.27ms
+step  2050 | loss: 1.891655 | lr: 2.08e-04 | norm: 2.7367 | dt: 474.09ms
+step  2060 | loss: 1.844364 | lr: 2.07e-04 | norm: 2.6965 | dt: 479.64ms
+step  2070 | loss: 1.799872 | lr: 2.06e-04 | norm: 2.4682 | dt: 473.16ms
+step  2080 | loss: 1.639560 | lr: 2.05e-04 | norm: 2.4790 | dt: 474.37ms
+step  2090 | loss: 2.117270 | lr: 2.04e-04 | norm: 2.8856 | dt: 471.71ms
+step  2100 | loss: 2.108889 | lr: 2.03e-04 | norm: 2.8407 | dt: 472.11ms
+step  2110 | loss: 1.895216 | lr: 2.03e-04 | norm: 2.8202 | dt: 472.51ms
+step  2120 | loss: 1.629334 | lr: 2.02e-04 | norm: 2.7371 | dt: 476.43ms
+step  2130 | loss: 1.915892 | lr: 2.01e-04 | norm: 3.1336 | dt: 471.03ms
+step  2140 | loss: 2.248440 | lr: 2.00e-04 | norm: 3.6292 | dt: 471.11ms
+step  2150 | loss: 2.072694 | lr: 1.99e-04 | norm: 2.9668 | dt: 470.59ms
+step  2160 | loss: 1.655822 | lr: 1.98e-04 | norm: 2.9539 | dt: 473.42ms
+step  2170 | loss: 1.604371 | lr: 1.98e-04 | norm: 2.5266 | dt: 472.71ms
+step  2180 | loss: 1.342286 | lr: 1.97e-04 | norm: 2.4336 | dt: 476.10ms
+step  2190 | loss: 1.756917 | lr: 1.96e-04 | norm: 2.7448 | dt: 475.28ms
+step  2200 | loss: 1.925235 | lr: 1.95e-04 | norm: 3.0164 | dt: 472.80ms
+step  2210 | loss: 1.825564 | lr: 1.94e-04 | norm: 3.0030 | dt: 480.83ms
+step  2220 | loss: 1.918816 | lr: 1.93e-04 | norm: 3.1123 | dt: 475.80ms
+step  2230 | loss: 1.657788 | lr: 1.93e-04 | norm: 3.3368 | dt: 473.55ms
+step  2240 | loss: 1.770609 | lr: 1.92e-04 | norm: 3.0199 | dt: 472.91ms
+step  2250 | loss: 1.967309 | lr: 1.91e-04 | norm: 3.5870 | dt: 475.16ms
+step  2260 | loss: 1.932416 | lr: 1.90e-04 | norm: 3.2462 | dt: 480.69ms
+step  2270 | loss: 1.920501 | lr: 1.89e-04 | norm: 3.1778 | dt: 472.33ms
+step  2280 | loss: 1.398482 | lr: 1.88e-04 | norm: 2.5993 | dt: 472.41ms
+step  2290 | loss: 1.620962 | lr: 1.87e-04 | norm: 3.3295 | dt: 471.95ms
+step  2300 | loss: 1.379186 | lr: 1.87e-04 | norm: 2.9765 | dt: 471.69ms
+step  2310 | loss: 1.836000 | lr: 1.86e-04 | norm: 3.4204 | dt: 485.22ms
+step  2320 | loss: 1.410918 | lr: 1.85e-04 | norm: 2.7270 | dt: 469.99ms
+step  2330 | loss: 1.453133 | lr: 1.84e-04 | norm: 2.6998 | dt: 468.80ms
+step  2340 | loss: 1.418866 | lr: 1.83e-04 | norm: 2.9349 | dt: 468.94ms
+step  2350 | loss: 1.503118 | lr: 1.82e-04 | norm: 2.6854 | dt: 471.07ms
+step  2360 | loss: 1.492614 | lr: 1.81e-04 | norm: 2.9794 | dt: 471.94ms
+step  2370 | loss: 1.235014 | lr: 1.81e-04 | norm: 2.7910 | dt: 468.81ms
+step  2380 | loss: 1.164950 | lr: 1.80e-04 | norm: 2.6380 | dt: 471.43ms
+step  2390 | loss: 1.165990 | lr: 1.79e-04 | norm: 2.4326 | dt: 471.98ms
+step  2400 | loss: 1.119877 | lr: 1.78e-04 | norm: 2.5305 | dt: 469.31ms
+step  2410 | loss: 1.060551 | lr: 1.77e-04 | norm: 2.4192 | dt: 469.40ms
+step  2420 | loss: 1.450662 | lr: 1.76e-04 | norm: 2.8699 | dt: 487.46ms
+step  2430 | loss: 1.401374 | lr: 1.75e-04 | norm: 3.0422 | dt: 468.41ms
+step  2440 | loss: 1.231576 | lr: 1.75e-04 | norm: 2.7630 | dt: 468.11ms
+step  2450 | loss: 1.048853 | lr: 1.74e-04 | norm: 2.6701 | dt: 475.97ms
+step  2460 | loss: 1.264884 | lr: 1.73e-04 | norm: 2.9695 | dt: 467.81ms
+step  2470 | loss: 1.533822 | lr: 1.72e-04 | norm: 3.1555 | dt: 469.70ms
+step  2480 | loss: 1.380218 | lr: 1.71e-04 | norm: 3.1509 | dt: 471.48ms
+step  2490 | loss: 1.201620 | lr: 1.70e-04 | norm: 3.0666 | dt: 468.40ms
+step  2500 | loss: 0.967404 | lr: 1.69e-04 | norm: 2.4913 | dt: 470.88ms
+
+======================================================================
+Sample generation at step 2500:
+ROMEO: if therefore lay you?
+
+BRUTUS:
+A struck hope of four, as 'twixt my mother
+Whereof has set aside; and with such a heart
+As deep as lated of valour as 'gainst used
+As foe to harm fall proque of NASLcester's ears!
+
+CORIOLANUS:
+Let me be wind.
+Thou didst obst apace.
+
+AEdile:
+With a brace of one mother,
+Who rarm'd and brought away these new own?
+If I had thought; against my poor hand,
+Where most mere soul was thine for peace; my son,
+I have given mine own.
+
+
+======================================================================
+
+step  2510 | loss: 0.820241 | lr: 1.68e-04 | norm: 2.4099 | dt: 469.07ms
+step  2520 | loss: 1.100865 | lr: 1.68e-04 | norm: 2.5050 | dt: 466.84ms
+step  2530 | loss: 1.328938 | lr: 1.67e-04 | norm: 2.9957 | dt: 468.09ms
+step  2540 | loss: 1.184163 | lr: 1.66e-04 | norm: 3.0794 | dt: 477.17ms
+step  2550 | loss: 1.205820 | lr: 1.65e-04 | norm: 2.8979 | dt: 475.00ms
+step  2560 | loss: 1.041533 | lr: 1.64e-04 | norm: 2.6222 | dt: 476.57ms
+step  2570 | loss: 1.170778 | lr: 1.63e-04 | norm: 2.9093 | dt: 473.85ms
+step  2580 | loss: 1.269660 | lr: 1.62e-04 | norm: 3.0932 | dt: 478.27ms
+step  2590 | loss: 1.205447 | lr: 1.62e-04 | norm: 2.8646 | dt: 468.94ms
+step  2600 | loss: 1.214553 | lr: 1.61e-04 | norm: 2.9168 | dt: 481.94ms
+step  2610 | loss: 0.882998 | lr: 1.60e-04 | norm: 2.6132 | dt: 480.48ms
+step  2620 | loss: 1.066340 | lr: 1.59e-04 | norm: 3.2120 | dt: 481.53ms
+step  2630 | loss: 0.767053 | lr: 1.58e-04 | norm: 2.5668 | dt: 480.15ms
+step  2640 | loss: 1.180406 | lr: 1.57e-04 | norm: 3.0535 | dt: 481.35ms
+step  2650 | loss: 0.897069 | lr: 1.56e-04 | norm: 2.6915 | dt: 484.16ms
+step  2660 | loss: 0.844212 | lr: 1.55e-04 | norm: 2.3901 | dt: 469.67ms
+step  2670 | loss: 0.851863 | lr: 1.55e-04 | norm: 2.8170 | dt: 469.84ms
+step  2680 | loss: 0.910722 | lr: 1.54e-04 | norm: 2.6927 | dt: 469.86ms
+step  2690 | loss: 0.914156 | lr: 1.53e-04 | norm: 2.5763 | dt: 468.37ms
+step  2700 | loss: 0.730375 | lr: 1.52e-04 | norm: 2.5015 | dt: 468.83ms
+step  2710 | loss: 0.677862 | lr: 1.51e-04 | norm: 2.3533 | dt: 468.58ms
+step  2720 | loss: 0.618860 | lr: 1.50e-04 | norm: 2.1627 | dt: 470.43ms
+step  2730 | loss: 0.621822 | lr: 1.49e-04 | norm: 2.2559 | dt: 468.15ms
+step  2740 | loss: 0.549374 | lr: 1.49e-04 | norm: 2.1624 | dt: 468.69ms
+step  2750 | loss: 0.837745 | lr: 1.48e-04 | norm: 2.6403 | dt: 468.70ms
+step  2760 | loss: 0.813184 | lr: 1.47e-04 | norm: 2.6117 | dt: 468.58ms
+step  2770 | loss: 0.699502 | lr: 1.46e-04 | norm: 2.7842 | dt: 469.27ms
+step  2780 | loss: 0.580422 | lr: 1.45e-04 | norm: 2.1248 | dt: 470.83ms
+step  2790 | loss: 0.819165 | lr: 1.44e-04 | norm: 2.9745 | dt: 471.02ms
+step  2800 | loss: 0.910275 | lr: 1.43e-04 | norm: 3.0223 | dt: 468.24ms
+step  2810 | loss: 0.896328 | lr: 1.43e-04 | norm: 2.6779 | dt: 468.56ms
+step  2820 | loss: 0.699091 | lr: 1.42e-04 | norm: 2.3558 | dt: 471.18ms
+step  2830 | loss: 0.482662 | lr: 1.41e-04 | norm: 2.0619 | dt: 470.18ms
+step  2840 | loss: 0.406071 | lr: 1.40e-04 | norm: 2.0894 | dt: 470.50ms
+step  2850 | loss: 0.623329 | lr: 1.39e-04 | norm: 2.2177 | dt: 469.27ms
+step  2860 | loss: 0.765901 | lr: 1.38e-04 | norm: 2.6094 | dt: 470.73ms
+step  2870 | loss: 0.682274 | lr: 1.37e-04 | norm: 2.5985 | dt: 467.99ms
+step  2880 | loss: 0.654068 | lr: 1.37e-04 | norm: 2.3797 | dt: 468.72ms
+step  2890 | loss: 0.547035 | lr: 1.36e-04 | norm: 2.1875 | dt: 469.40ms
+step  2900 | loss: 0.598268 | lr: 1.35e-04 | norm: 2.2330 | dt: 469.72ms
+step  2910 | loss: 0.723181 | lr: 1.34e-04 | norm: 2.8257 | dt: 468.72ms
+step  2920 | loss: 0.695790 | lr: 1.33e-04 | norm: 2.3491 | dt: 468.83ms
+step  2930 | loss: 0.690762 | lr: 1.32e-04 | norm: 2.5596 | dt: 469.38ms
+step  2940 | loss: 0.466153 | lr: 1.32e-04 | norm: 2.0034 | dt: 468.00ms
+step  2950 | loss: 0.653910 | lr: 1.31e-04 | norm: 2.8400 | dt: 469.86ms
+step  2960 | loss: 0.401812 | lr: 1.30e-04 | norm: 1.9379 | dt: 468.11ms
+step  2970 | loss: 0.732519 | lr: 1.29e-04 | norm: 2.8281 | dt: 472.54ms
+step  2980 | loss: 0.527382 | lr: 1.28e-04 | norm: 2.2823 | dt: 470.12ms
+step  2990 | loss: 0.446936 | lr: 1.27e-04 | norm: 2.0395 | dt: 472.55ms
+step  3000 | loss: 0.427832 | lr: 1.27e-04 | norm: 2.3745 | dt: 468.79ms
+
+======================================================================
+Sample generation at step 3000:
+ROMEO:
+Where is my cousin, that who speaks so long?
+
+GLOUCESTER:
+By his great daughter, most unliesling:
+When all his gented baunts he stands,
+That, in his law, worse than very as we did,
+Had not live to stay into his doings.
+
+KING LEWIS XI:
+Be merryly king, gentle lords, to let's go.
+
+GLOUCESTER:
+No give my accaces into his business that
+You have deserved. You must pern me;
+Being I can so, would have you come two
+By what we were, that they behold away
+On day to norow to take
+======================================================================
+
+step  3010 | loss: 0.426769 | lr: 1.26e-04 | norm: 2.0582 | dt: 468.47ms
+step  3020 | loss: 0.492914 | lr: 1.25e-04 | norm: 2.0291 | dt: 468.41ms
+step  3030 | loss: 0.328270 | lr: 1.24e-04 | norm: 1.9998 | dt: 471.47ms
+step  3040 | loss: 0.324755 | lr: 1.23e-04 | norm: 1.6885 | dt: 470.31ms
+step  3050 | loss: 0.279877 | lr: 1.22e-04 | norm: 1.7158 | dt: 468.42ms
+step  3060 | loss: 0.300879 | lr: 1.22e-04 | norm: 1.7498 | dt: 471.30ms
+step  3070 | loss: 0.271039 | lr: 1.21e-04 | norm: 1.8712 | dt: 470.58ms
+step  3080 | loss: 0.459753 | lr: 1.20e-04 | norm: 2.0123 | dt: 472.40ms
+step  3090 | loss: 0.408180 | lr: 1.19e-04 | norm: 2.0190 | dt: 468.69ms
+step  3100 | loss: 0.366120 | lr: 1.18e-04 | norm: 2.0426 | dt: 468.75ms
+step  3110 | loss: 0.291056 | lr: 1.18e-04 | norm: 1.8671 | dt: 468.63ms
+step  3120 | loss: 0.403655 | lr: 1.17e-04 | norm: 1.9895 | dt: 469.77ms
+step  3130 | loss: 0.474247 | lr: 1.16e-04 | norm: 2.2026 | dt: 469.95ms
+step  3140 | loss: 0.502272 | lr: 1.15e-04 | norm: 2.1712 | dt: 469.15ms
+step  3150 | loss: 0.377020 | lr: 1.14e-04 | norm: 1.7931 | dt: 471.67ms
+step  3160 | loss: 0.207180 | lr: 1.14e-04 | norm: 1.5347 | dt: 470.14ms
+step  3170 | loss: 0.182768 | lr: 1.13e-04 | norm: 1.4338 | dt: 512.20ms
+step  3180 | loss: 0.297483 | lr: 1.12e-04 | norm: 1.8442 | dt: 504.51ms
+step  3190 | loss: 0.404119 | lr: 1.11e-04 | norm: 2.2379 | dt: 472.99ms
+step  3200 | loss: 0.408380 | lr: 1.10e-04 | norm: 2.3538 | dt: 471.43ms
+step  3210 | loss: 0.386111 | lr: 1.10e-04 | norm: 2.3423 | dt: 471.69ms
+step  3220 | loss: 0.263755 | lr: 1.09e-04 | norm: 2.0465 | dt: 468.95ms
+step  3230 | loss: 0.320258 | lr: 1.08e-04 | norm: 2.1679 | dt: 469.55ms
+step  3240 | loss: 0.397862 | lr: 1.07e-04 | norm: 2.2968 | dt: 470.86ms
+step  3250 | loss: 0.377442 | lr: 1.06e-04 | norm: 1.8798 | dt: 470.10ms
+step  3260 | loss: 0.374556 | lr: 1.06e-04 | norm: 2.0566 | dt: 469.30ms
+step  3270 | loss: 0.242766 | lr: 1.05e-04 | norm: 1.6566 | dt: 469.31ms
+step  3280 | loss: 0.341574 | lr: 1.04e-04 | norm: 2.1707 | dt: 468.30ms
+step  3290 | loss: 0.202643 | lr: 1.03e-04 | norm: 1.8235 | dt: 468.98ms
+step  3300 | loss: 0.373009 | lr: 1.03e-04 | norm: 2.2710 | dt: 469.89ms
+step  3310 | loss: 0.237111 | lr: 1.02e-04 | norm: 1.6314 | dt: 468.28ms
+step  3320 | loss: 0.272807 | lr: 1.01e-04 | norm: 1.8955 | dt: 468.24ms
+step  3330 | loss: 0.228680 | lr: 1.00e-04 | norm: 1.8597 | dt: 471.00ms
+step  3340 | loss: 0.239146 | lr: 9.95e-05 | norm: 1.7414 | dt: 468.54ms
+step  3350 | loss: 0.225687 | lr: 9.88e-05 | norm: 1.4407 | dt: 469.58ms
+step  3360 | loss: 0.164974 | lr: 9.80e-05 | norm: 1.5651 | dt: 467.75ms
+step  3370 | loss: 0.152379 | lr: 9.73e-05 | norm: 1.4120 | dt: 468.86ms
+step  3380 | loss: 0.146465 | lr: 9.65e-05 | norm: 1.2064 | dt: 468.53ms
+step  3390 | loss: 0.134175 | lr: 9.58e-05 | norm: 1.2216 | dt: 470.73ms
+step  3400 | loss: 0.148077 | lr: 9.50e-05 | norm: 1.4464 | dt: 469.98ms
+step  3410 | loss: 0.238977 | lr: 9.43e-05 | norm: 1.6978 | dt: 471.83ms
+step  3420 | loss: 0.184885 | lr: 9.35e-05 | norm: 1.2885 | dt: 470.36ms
+step  3430 | loss: 0.159232 | lr: 9.28e-05 | norm: 1.3815 | dt: 469.95ms
+step  3440 | loss: 0.146193 | lr: 9.21e-05 | norm: 1.4813 | dt: 469.29ms
+step  3450 | loss: 0.180242 | lr: 9.14e-05 | norm: 1.5266 | dt: 468.89ms
+step  3460 | loss: 0.255668 | lr: 9.06e-05 | norm: 1.7673 | dt: 468.89ms
+step  3470 | loss: 0.244000 | lr: 8.99e-05 | norm: 1.2635 | dt: 469.48ms
+step  3480 | loss: 0.207207 | lr: 8.92e-05 | norm: 1.6690 | dt: 468.58ms
+step  3490 | loss: 0.104506 | lr: 8.85e-05 | norm: 1.4305 | dt: 469.85ms
+step  3500 | loss: 0.103023 | lr: 8.78e-05 | norm: 1.3268 | dt: 470.85ms
+
+======================================================================
+Sample generation at step 3500:
+ROMEO:
+Tell, what to-day?
+
+CLARENCE:
+Alas, poor soul! I have not offended our love.
+O Margaret, stay to death! buried!
+ARCH itself mistrust and Lord Hastings,
+A joyful at good sea, to stay on other,
+Whose factionrate and mischiefs out themselves;
+Wife, nothing, these dreadful parts of wings,
+Whose ancientounds at war and Derby;
+Like saveer!--that ever we done!
+So, indeed, this unmerowl, who sent you like
+As gives a garad than him as a
+Un dull way to flatterling a princely!
+Ah the most accursed bent his happy coat
+======================================================================
+
+step  3510 | loss: 0.163630 | lr: 8.71e-05 | norm: 1.7795 | dt: 469.49ms
+step  3520 | loss: 0.236859 | lr: 8.64e-05 | norm: 1.7402 | dt: 469.09ms
+step  3530 | loss: 0.203264 | lr: 8.56e-05 | norm: 1.6528 | dt: 468.58ms
+step  3540 | loss: 0.149814 | lr: 8.50e-05 | norm: 1.2862 | dt: 471.15ms
+step  3550 | loss: 0.179217 | lr: 8.43e-05 | norm: 1.6470 | dt: 469.13ms
+step  3560 | loss: 0.174263 | lr: 8.36e-05 | norm: 1.5673 | dt: 468.05ms
+step  3570 | loss: 0.238374 | lr: 8.29e-05 | norm: 1.7551 | dt: 472.82ms
+step  3580 | loss: 0.198996 | lr: 8.22e-05 | norm: 1.6405 | dt: 471.63ms
+step  3590 | loss: 0.188352 | lr: 8.15e-05 | norm: 1.5097 | dt: 477.76ms
+step  3600 | loss: 0.121987 | lr: 8.08e-05 | norm: 1.3086 | dt: 471.28ms
+step  3610 | loss: 0.153457 | lr: 8.02e-05 | norm: 1.4399 | dt: 468.26ms
+step  3620 | loss: 0.087545 | lr: 7.95e-05 | norm: 0.9696 | dt: 469.74ms
+step  3630 | loss: 0.194078 | lr: 7.88e-05 | norm: 1.6734 | dt: 468.89ms
+step  3640 | loss: 0.118972 | lr: 7.82e-05 | norm: 1.1502 | dt: 470.67ms
+step  3650 | loss: 0.122276 | lr: 7.75e-05 | norm: 1.0148 | dt: 469.25ms
+step  3660 | loss: 0.101408 | lr: 7.68e-05 | norm: 1.2641 | dt: 469.64ms
+step  3670 | loss: 0.122535 | lr: 7.62e-05 | norm: 1.4131 | dt: 471.23ms
+step  3680 | loss: 0.119094 | lr: 7.55e-05 | norm: 1.3419 | dt: 470.51ms
+step  3690 | loss: 0.081206 | lr: 7.49e-05 | norm: 1.1093 | dt: 470.20ms
+step  3700 | loss: 0.074204 | lr: 7.42e-05 | norm: 0.9073 | dt: 469.48ms
+step  3710 | loss: 0.070661 | lr: 7.36e-05 | norm: 1.1364 | dt: 470.53ms
+step  3720 | loss: 0.064775 | lr: 7.30e-05 | norm: 1.2300 | dt: 471.08ms
+step  3730 | loss: 0.084403 | lr: 7.23e-05 | norm: 1.2538 | dt: 470.90ms
+step  3740 | loss: 0.126983 | lr: 7.17e-05 | norm: 1.2505 | dt: 470.86ms
+step  3750 | loss: 0.119842 | lr: 7.11e-05 | norm: 1.4189 | dt: 470.27ms
+step  3760 | loss: 0.070647 | lr: 7.05e-05 | norm: 0.8126 | dt: 470.10ms
+step  3770 | loss: 0.060859 | lr: 6.98e-05 | norm: 0.7525 | dt: 469.01ms
+step  3780 | loss: 0.088544 | lr: 6.92e-05 | norm: 0.9876 | dt: 467.24ms
+step  3790 | loss: 0.124722 | lr: 6.86e-05 | norm: 1.1746 | dt: 468.65ms
+step  3800 | loss: 0.115417 | lr: 6.80e-05 | norm: 1.2162 | dt: 468.10ms
+step  3810 | loss: 0.107695 | lr: 6.74e-05 | norm: 1.1301 | dt: 469.90ms
+step  3820 | loss: 0.051679 | lr: 6.68e-05 | norm: 0.9070 | dt: 469.96ms
+step  3830 | loss: 0.053473 | lr: 6.62e-05 | norm: 0.8625 | dt: 469.66ms
+step  3840 | loss: 0.102480 | lr: 6.56e-05 | norm: 1.1161 | dt: 468.74ms
+step  3850 | loss: 0.110448 | lr: 6.51e-05 | norm: 1.1032 | dt: 476.67ms
+step  3860 | loss: 0.129651 | lr: 6.45e-05 | norm: 1.6995 | dt: 471.40ms
+step  3870 | loss: 0.078655 | lr: 6.39e-05 | norm: 1.0245 | dt: 469.49ms
+step  3880 | loss: 0.073106 | lr: 6.33e-05 | norm: 0.9258 | dt: 469.96ms
+step  3890 | loss: 0.072781 | lr: 6.28e-05 | norm: 0.9388 | dt: 470.02ms
+step  3900 | loss: 0.126304 | lr: 6.22e-05 | norm: 1.2827 | dt: 468.98ms
+step  3910 | loss: 0.093570 | lr: 6.16e-05 | norm: 0.9655 | dt: 468.22ms
+step  3920 | loss: 0.134237 | lr: 6.11e-05 | norm: 1.4091 | dt: 469.75ms
+step  3930 | loss: 0.063926 | lr: 6.05e-05 | norm: 0.8513 | dt: 468.45ms
+step  3940 | loss: 0.076369 | lr: 6.00e-05 | norm: 0.8672 | dt: 468.45ms
+step  3950 | loss: 0.052965 | lr: 5.95e-05 | norm: 0.8440 | dt: 467.81ms
+step  3960 | loss: 0.108138 | lr: 5.89e-05 | norm: 1.3496 | dt: 469.37ms
+step  3970 | loss: 0.059425 | lr: 5.84e-05 | norm: 0.7190 | dt: 468.00ms
+step  3980 | loss: 0.078601 | lr: 5.79e-05 | norm: 1.2520 | dt: 470.29ms
+step  3990 | loss: 0.063963 | lr: 5.73e-05 | norm: 1.0523 | dt: 468.64ms
+step  4000 | loss: 0.053956 | lr: 5.68e-05 | norm: 0.8576 | dt: 468.44ms
+
+======================================================================
+Sample generation at step 4000:
+ROMEO:
+Where is my lord, undam? By my troaness,
+The fawnd, hath struck 'em again,
+And use to them not a Christianable.
+
+HASTINGS:
+So much the one horse doth meet his grace.
+
+HASTINGS:
+ NASL, madam, if I may charge you what you have done,
+Or brooks me by a book or thine own!
+You are to fight from mine, and you my hear order
+Appear your great danger with your honour.
+
+HASTINGS:
+I shall still have all once more
+Than any poor's to begin at once;
+Deserves me no longer walls,
+======================================================================
+
+step  4010 | loss: 0.067125 | lr: 5.63e-05 | norm: 1.0896 | dt: 467.81ms
+step  4020 | loss: 0.039965 | lr: 5.58e-05 | norm: 0.5907 | dt: 467.33ms
+step  4030 | loss: 0.043303 | lr: 5.53e-05 | norm: 0.8787 | dt: 468.14ms
+step  4040 | loss: 0.042108 | lr: 5.48e-05 | norm: 0.6143 | dt: 468.82ms
+step  4050 | loss: 0.039665 | lr: 5.43e-05 | norm: 0.6462 | dt: 467.87ms
+step  4060 | loss: 0.042500 | lr: 5.38e-05 | norm: 0.6382 | dt: 469.60ms
+step  4070 | loss: 0.068756 | lr: 5.33e-05 | norm: 0.9330 | dt: 468.21ms
+step  4080 | loss: 0.057850 | lr: 5.28e-05 | norm: 0.9079 | dt: 468.83ms
+step  4090 | loss: 0.055816 | lr: 5.23e-05 | norm: 0.9722 | dt: 470.34ms
+step  4100 | loss: 0.036197 | lr: 5.19e-05 | norm: 0.5589 | dt: 470.01ms
+step  4110 | loss: 0.052222 | lr: 5.14e-05 | norm: 1.1340 | dt: 470.62ms
+step  4120 | loss: 0.063658 | lr: 5.09e-05 | norm: 1.0629 | dt: 470.88ms
+step  4130 | loss: 0.072928 | lr: 5.05e-05 | norm: 0.7986 | dt: 468.40ms
+step  4140 | loss: 0.060747 | lr: 5.00e-05 | norm: 0.9420 | dt: 472.03ms
+step  4150 | loss: 0.036347 | lr: 4.96e-05 | norm: 0.6984 | dt: 471.57ms
+step  4160 | loss: 0.039621 | lr: 4.91e-05 | norm: 0.8007 | dt: 470.30ms
+step  4170 | loss: 0.057147 | lr: 4.87e-05 | norm: 0.8940 | dt: 469.10ms
+step  4180 | loss: 0.058429 | lr: 4.82e-05 | norm: 0.8603 | dt: 468.76ms
+step  4190 | loss: 0.054441 | lr: 4.78e-05 | norm: 0.7758 | dt: 468.47ms
+step  4200 | loss: 0.044980 | lr: 4.74e-05 | norm: 0.5464 | dt: 467.65ms
+step  4210 | loss: 0.049802 | lr: 4.69e-05 | norm: 0.8621 | dt: 468.56ms
+step  4220 | loss: 0.042389 | lr: 4.65e-05 | norm: 0.5773 | dt: 470.19ms
+step  4230 | loss: 0.062618 | lr: 4.61e-05 | norm: 0.6702 | dt: 468.11ms
+step  4240 | loss: 0.051593 | lr: 4.57e-05 | norm: 0.5106 | dt: 468.61ms
+step  4250 | loss: 0.068659 | lr: 4.53e-05 | norm: 0.9283 | dt: 469.76ms
+step  4260 | loss: 0.047515 | lr: 4.49e-05 | norm: 0.8366 | dt: 470.08ms
+step  4270 | loss: 0.046050 | lr: 4.45e-05 | norm: 0.8077 | dt: 469.10ms
+step  4280 | loss: 0.037713 | lr: 4.41e-05 | norm: 0.5844 | dt: 468.89ms
+step  4290 | loss: 0.054782 | lr: 4.37e-05 | norm: 1.0616 | dt: 469.38ms
+step  4300 | loss: 0.033118 | lr: 4.34e-05 | norm: 0.5049 | dt: 469.16ms
+step  4310 | loss: 0.038388 | lr: 4.30e-05 | norm: 0.3516 | dt: 467.45ms
+step  4320 | loss: 0.038984 | lr: 4.26e-05 | norm: 0.8241 | dt: 468.34ms
+step  4330 | loss: 0.034556 | lr: 4.23e-05 | norm: 0.6052 | dt: 468.19ms
+step  4340 | loss: 0.049039 | lr: 4.19e-05 | norm: 0.7586 | dt: 472.73ms
+step  4350 | loss: 0.026988 | lr: 4.16e-05 | norm: 0.3750 | dt: 468.07ms
+step  4360 | loss: 0.024962 | lr: 4.12e-05 | norm: 0.3022 | dt: 468.93ms
+step  4370 | loss: 0.030355 | lr: 4.09e-05 | norm: 0.7763 | dt: 468.37ms
+step  4380 | loss: 0.023129 | lr: 4.05e-05 | norm: 0.3524 | dt: 471.09ms
+step  4390 | loss: 0.023955 | lr: 4.02e-05 | norm: 0.4853 | dt: 471.10ms
+step  4400 | loss: 0.044752 | lr: 3.99e-05 | norm: 0.6635 | dt: 471.30ms
+step  4410 | loss: 0.029731 | lr: 3.95e-05 | norm: 0.4864 | dt: 470.94ms
+step  4420 | loss: 0.027498 | lr: 3.92e-05 | norm: 0.6653 | dt: 470.77ms
+step  4430 | loss: 0.027681 | lr: 3.89e-05 | norm: 0.4426 | dt: 468.84ms
+step  4440 | loss: 0.030144 | lr: 3.86e-05 | norm: 0.5444 | dt: 471.12ms
+step  4450 | loss: 0.117440 | lr: 3.83e-05 | norm: 1.1785 | dt: 470.53ms
+step  4460 | loss: 0.051692 | lr: 3.80e-05 | norm: 0.7038 | dt: 469.23ms
+step  4470 | loss: 0.047378 | lr: 3.77e-05 | norm: 0.7186 | dt: 470.03ms
+step  4480 | loss: 0.024637 | lr: 3.74e-05 | norm: 0.3236 | dt: 471.83ms
+step  4490 | loss: 0.026485 | lr: 3.72e-05 | norm: 0.4492 | dt: 469.46ms
+step  4500 | loss: 0.058793 | lr: 3.69e-05 | norm: 1.1194 | dt: 469.09ms
+
+======================================================================
+Sample generation at step 4500:
+ROMEO:
+We are within, and kill: to the north,
+For every things that looks be punish'd;
+For every one is nothing; but King Henry's death,
+His children is nowShe is deliver'd;
+Our comfort were breathing, and his lamentables,
+Stised eyes and loath kept his back:
+But this is highness to the queen a king
+Seekingter o' the glory of his glory,
+Thou crown'st the idle arms of the state,
+To dine the end of a beggar'st,
+To whom thou shalt haply or yours,
+Nor altogether aught by lovers' exile.
+What's thy name? and then there's more
+======================================================================
+
+step  4510 | loss: 0.044056 | lr: 3.66e-05 | norm: 0.7657 | dt: 470.20ms
+step  4520 | loss: 0.040749 | lr: 3.63e-05 | norm: 0.5454 | dt: 469.44ms
+step  4530 | loss: 0.035015 | lr: 3.61e-05 | norm: 0.4370 | dt: 470.23ms
+step  4540 | loss: 0.032254 | lr: 3.58e-05 | norm: 0.5437 | dt: 471.37ms
+step  4550 | loss: 0.030331 | lr: 3.56e-05 | norm: 0.6096 | dt: 468.74ms
+step  4560 | loss: 0.031672 | lr: 3.53e-05 | norm: 0.3661 | dt: 470.11ms
+step  4570 | loss: 0.033176 | lr: 3.51e-05 | norm: 0.4920 | dt: 468.85ms
+step  4580 | loss: 0.051034 | lr: 3.49e-05 | norm: 0.7935 | dt: 469.98ms
+step  4590 | loss: 0.035146 | lr: 3.46e-05 | norm: 0.5246 | dt: 471.63ms
+step  4600 | loss: 0.024106 | lr: 3.44e-05 | norm: 0.2889 | dt: 469.20ms
+step  4610 | loss: 0.028773 | lr: 3.42e-05 | norm: 0.4431 | dt: 468.82ms
+step  4620 | loss: 0.034983 | lr: 3.40e-05 | norm: 0.6624 | dt: 468.17ms
+step  4630 | loss: 0.019001 | lr: 3.38e-05 | norm: 0.2226 | dt: 469.56ms
+step  4640 | loss: 0.031017 | lr: 3.36e-05 | norm: 0.3572 | dt: 471.80ms
+step  4650 | loss: 0.029003 | lr: 3.34e-05 | norm: 0.4946 | dt: 471.10ms
+step  4660 | loss: 0.024287 | lr: 3.32e-05 | norm: 0.3683 | dt: 472.70ms
+step  4670 | loss: 0.049789 | lr: 3.30e-05 | norm: 0.6691 | dt: 468.31ms
+step  4680 | loss: 0.022320 | lr: 3.28e-05 | norm: 0.2459 | dt: 468.52ms
+step  4690 | loss: 0.021551 | lr: 3.27e-05 | norm: 0.4327 | dt: 471.22ms
+step  4700 | loss: 0.024252 | lr: 3.25e-05 | norm: 0.4965 | dt: 470.56ms
+step  4710 | loss: 0.020374 | lr: 3.23e-05 | norm: 0.5740 | dt: 468.25ms
+step  4720 | loss: 0.020157 | lr: 3.22e-05 | norm: 0.2989 | dt: 469.23ms
+step  4730 | loss: 0.028729 | lr: 3.20e-05 | norm: 0.2788 | dt: 470.84ms
+step  4740 | loss: 0.024283 | lr: 3.19e-05 | norm: 0.3877 | dt: 472.92ms
+step  4750 | loss: 0.016133 | lr: 3.17e-05 | norm: 0.2938 | dt: 469.84ms
+step  4760 | loss: 0.019602 | lr: 3.16e-05 | norm: 0.2773 | dt: 469.55ms
+step  4770 | loss: 0.019106 | lr: 3.15e-05 | norm: 0.2927 | dt: 473.08ms
+step  4780 | loss: 0.030109 | lr: 3.13e-05 | norm: 0.4592 | dt: 468.30ms
+step  4790 | loss: 0.037733 | lr: 3.12e-05 | norm: 0.3114 | dt: 469.36ms
+step  4800 | loss: 0.029576 | lr: 3.11e-05 | norm: 0.4492 | dt: 469.26ms
+step  4810 | loss: 0.022967 | lr: 3.10e-05 | norm: 0.4189 | dt: 470.52ms
+step  4820 | loss: 0.018236 | lr: 3.09e-05 | norm: 0.2693 | dt: 467.85ms
+step  4830 | loss: 0.048445 | lr: 3.08e-05 | norm: 0.7857 | dt: 468.78ms
+step  4840 | loss: 0.027490 | lr: 3.07e-05 | norm: 0.3357 | dt: 469.91ms
+step  4850 | loss: 0.027053 | lr: 3.06e-05 | norm: 0.3494 | dt: 469.38ms
+step  4860 | loss: 0.023503 | lr: 3.05e-05 | norm: 0.3028 | dt: 474.53ms
+step  4870 | loss: 0.020709 | lr: 3.05e-05 | norm: 0.3024 | dt: 471.14ms
+step  4880 | loss: 0.025421 | lr: 3.04e-05 | norm: 0.4555 | dt: 469.05ms
+step  4890 | loss: 0.024809 | lr: 3.03e-05 | norm: 0.2644 | dt: 468.64ms
+step  4900 | loss: 0.021492 | lr: 3.03e-05 | norm: 0.2514 | dt: 470.16ms
+step  4910 | loss: 0.029308 | lr: 3.02e-05 | norm: 0.3333 | dt: 469.68ms
+step  4920 | loss: 0.022942 | lr: 3.02e-05 | norm: 0.3213 | dt: 468.63ms
+step  4930 | loss: 0.017766 | lr: 3.01e-05 | norm: 0.2911 | dt: 470.25ms
+step  4940 | loss: 0.022354 | lr: 3.01e-05 | norm: 0.2782 | dt: 469.71ms
+step  4950 | loss: 0.022630 | lr: 3.01e-05 | norm: 0.3146 | dt: 468.31ms
+step  4960 | loss: 0.017160 | lr: 3.00e-05 | norm: 0.2169 | dt: 468.99ms
+step  4970 | loss: 0.024966 | lr: 3.00e-05 | norm: 0.2580 | dt: 474.69ms
+step  4980 | loss: 0.028018 | lr: 3.00e-05 | norm: 0.3717 | dt: 472.44ms
+step  4990 | loss: 0.015248 | lr: 3.00e-05 | norm: 0.2710 | dt: 469.22ms
+
+======================================================================
+Sample generation at step 4999:
+ROMEO:
+Are you call that your brother did find
+Take by the crown or teach you here.
+
+Lord Marshal:
+Hence! nay, pardon me; and, good friends,
+On too hot a gentleman, who's be firm
+Would slays and like the tender gentleman,
+But that the Jack and tears of men run
+To hide his cheeks against the sight of heaven.
+Methinks he come, and, when he loved her,
+In this great presence, he hast bought
+A king and that got their subjects' people,
+No sudden, her brother's son, all the world,
+That, being a Christian o'clock,
+We come to her as plainly woe
+======================================================================
+
+Checkpoint saved to checkpoint_5000.pt
+
+======================================================================
+CHECKPOINT SAVED AT STEP 5000
+======================================================================
+
+
+Training completed at step 4999
+Final loss: 0.017523
+
+======================================================================
+FIRST TRAINING PHASE COMPLETE
+To resume for 50 more steps, run:
+  python -u train_smollm2.py --resume | tee training_log_resume.txt
+======================================================================
